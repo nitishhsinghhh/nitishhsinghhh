@@ -36,6 +36,25 @@ A polyglot service demonstrating native C++ execution integrated with a managed 
 - **Memory ownership:** Applied explicit allocation and deallocation contracts across the native-managed boundary.
 - **Infrastructure:** Docker, NGINX, React and GitHub Actions.
 
+### PhotonLab — High-Performance Imaging Workstation
+
+[PhotonLab](https://github.com/nitishhsinghhh/PhotonLab)
+
+A high-performance workstation for professional 16-bit TIFF image visualization, analysis and processing, combining a WPF desktop application, a managed C# service layer and a native C++17 processing engine.
+
+**Engineering highlights:**
+
+- **Native image processing:** C++17 engine supporting gamma correction, median filtering, sharpening and window/level transformations.
+- **Desktop architecture:** WPF and MVVM with clear separation between UI, ViewModels, application services and core contracts.
+- **Managed–native interoperability:** P/Invoke integration connecting the C# application layer with native C++ processing.
+- **Image analysis:** Histogram generation, statistical analysis and pixel-level inspection.
+- **Responsive processing:** Asynchronous processing workflows designed to keep the desktop interface responsive.
+- **Cross-platform native builds:** Docker-orchestrated build infrastructure targeting Linux shared libraries, Windows DLLs and macOS dynamic libraries.
+- **Engineering quality:** GoogleTest-based native validation, managed unit tests and integration testing.
+- **Observability:** Structured logging and OpenTelemetry integration.
+
+**Architecture focus:** Separation of concerns, native resource boundaries, image-processing pipelines, cross-platform compilation and testable system design.
+
 ### C++ Engineering Knowledge Base
 
 [Tips-and-Tricks-for-Programming-using-Cpp](https://github.com/nitishhsinghhh/Tips-and-Tricks-for-Programming-using-Cpp)
@@ -77,20 +96,6 @@ Every learning day should produce something tangible: an implementation, experim
 **The goal isn't to accumulate commits or pull requests. It is to develop engineering depth, strengthen technical judgment and build the ability to design and implement reliable systems.**
 
 The repository documents the work, experiments, decisions and lessons learned throughout the journey.
-
----
-
-## Open-Source Engineering
-
-I contribute to established projects to understand real-world engineering practices, investigate issues, improve tooling and collaborate through code review.
-
-**Day 001 contribution:**
-
-[GitHub CLI — Use golang:1.27 by default in API-host gateway test runner](https://github.com/cli/cli/pull/15251)
-
-A targeted test-infrastructure compatibility correction aligning the default Go container image with the repository's declared toolchain requirement.
-
-*Status: Submitted — awaiting upstream review.*
 
 ---
 
