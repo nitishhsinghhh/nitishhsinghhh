@@ -27,14 +27,14 @@ My engineering interests span high-performance computing, native interoperabilit
 
 [case-conversion-api](https://github.com/nitishhsinghhh/case-conversion-api)
 
-A polyglot service demonstrating native C++ execution integrated with a managed .NET API.
+A high-performance polyglot service demonstrating modern native C++ execution integrated with a managed .NET API through a custom C-style ABI.
 
-- **Native interoperability:** C-style ABI connecting a C++17 engine with .NET 8 through P/Invoke.
-- **Performance testing:** Validated with a one-million-request workload.
-- **Hardware-aware orchestration:** Experimented with four-replica deployment on Apple Silicon.
-- **Observability:** Integrated OpenTelemetry and Jaeger for cross-process tracing.
-- **Memory ownership:** Applied explicit allocation and deallocation contracts across the native-managed boundary.
-- **Infrastructure:** Docker, NGINX, React and GitHub Actions.
+- **Native interoperability:** Custom C-style ABI connecting a C++23 processing engine with .NET 11 through Dynamic P/Invoke.
+- **Performance testing:** Evaluated through a one-million-request workload to assess throughput, latency, and service reliability.
+- **Hardware-aware orchestration:** Explored four-replica container deployment and workload distribution on Apple Silicon.
+- **Observability:** Integrated OpenTelemetry and Jaeger for distributed tracing and visibility across application components.
+- **Memory ownership:** Established explicit allocation, ownership, and deallocation contracts across the native-managed boundary.
+- **Infrastructure and delivery:** Docker, Docker Compose, NGINX, React, TypeScript, and GitHub Actions supporting containerized deployment and automated cross-platform CI/CD.
 
 ### PhotonLab — High-Performance Imaging Workstation
 
