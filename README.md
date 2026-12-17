@@ -1,121 +1,144 @@
-# Nitish Singh | Lead Software Systems Engineer
+# Nitish Singh | Lead Software Engineer | Systems Architecture & Platform Engineering
 
 **Architecting High-Performance Systems | Modern C++ | Distributed Systems | Platform Engineering**
 
-Bridging managed runtimes and native execution through modern C++, .NET, systems programming and software architecture.
+I design, build, modernize, and optimize software systems across native execution environments, managed runtimes, distributed services, and platform infrastructure.
 
-I work across the engineering lifecycle—from architecture and implementation to performance analysis, testing, deployment and production reliability. My interests include high-performance computing, native interoperability, distributed systems, concurrency, performance engineering and scalable platform design.
+My engineering work spans the complete software lifecycle—from architecture and technical design to implementation, performance analysis, testing, deployment, and production reliability.
+
+My focus is on understanding systems at their foundations: execution models, memory ownership, concurrency, interoperability, resource utilization, failure behavior, and architectural trade-offs.
+
+I believe strong engineering is not simply about writing code. It is about making systems measurable, maintainable, reliable, and efficient.
 
 ---
 
-## Technical Ecosystem
+## Technical Expertise
 
-| Domain | Technologies | Engineering Focus |
+| Engineering Domain | Technologies & Concepts | Focus |
 |---|---|---|
-| Backend & Systems | C++23, C++17, C#, .NET 11, P/Invoke, C ABI | Native interoperability, memory ownership, concurrency |
-| Architecture | Distributed Systems, Microservices, System Design, gRPC | Scalability, reliability, service boundaries |
-| Performance & Observability | Grafana k6, OpenTelemetry, Jaeger, PerfView | Benchmarking, profiling, latency and throughput analysis |
-| Infrastructure & Delivery | Docker, Docker Compose, NGINX, GitHub Actions, CMake | Containerization, CI/CD, cross-platform builds |
-| Hardware & Platforms | Apple Silicon ARM64, Windows x64, Linux | Architecture-aware optimization and portability |
+| Systems Programming | C++23, C++17, C#, .NET 11 | Native execution, memory management, concurrency |
+| Native Interoperability | P/Invoke, C ABI, Dynamic Loading | Resource ownership, ABI boundaries, managed-native integration |
+| Software Architecture | Distributed Systems, Microservices, gRPC | System boundaries, scalability, reliability |
+| Performance Engineering | Profiling, Benchmarking, PerfView, k6 | Latency, throughput, resource utilization |
+| Observability | OpenTelemetry, Jaeger, Grafana | Distributed tracing, diagnostics, operational visibility |
+| Infrastructure & Delivery | Docker, NGINX, CMake, GitHub Actions | CI/CD, deployment automation, cross-platform builds |
 | Data Engineering | Apache Spark, Delta Lake, DuckDB | Data processing and analytical systems |
-| Engineering Quality | GoogleTest, xUnit, CTest, CodeQL, clang-format | Automated validation, static analysis and maintainability |
+| Engineering Quality | GoogleTest, xUnit, CTest, CodeQL | Automated testing, static analysis, maintainability |
+| Platforms | Windows x64, Linux, Apple Silicon ARM64 | Portability and architecture-aware optimization |
 
 ---
 
 ## Featured Engineering Projects
 
-### Case Conversion Engine
+### 1. Case Conversion Engine — High-Performance Polyglot Architecture
 
-[case-conversion-api](https://github.com/nitishhsinghhh/case-conversion-api)
+**Repository:** [case-conversion-api](https://github.com/nitishhsinghhh/case-conversion-api)
 
-A high-performance polyglot service demonstrating how a native C++ execution engine can integrate with a managed .NET API through a custom C ABI.
+A polyglot software platform combining a native C++ execution engine with a managed .NET API and a modern web interface.
 
 **Architecture and engineering highlights**
 
-- **Native execution engine:** C++23 conversion engine designed around modular components, strategy-based processing and explicit resource management.
-- **Managed–native interoperability:** .NET 11 integration through Dynamic P/Invoke and a custom C ABI boundary.
-- **Memory ownership:** Explicit allocation, ownership and deallocation contracts across managed and native execution.
-- **API architecture:** ASP.NET Core REST endpoints supporting individual and batch conversion operations.
-- **Performance engineering:** Million-request workload evaluation focused on throughput, latency and service reliability.
-- **Container architecture:** Docker-based deployment with NGINX reverse proxying and exploration of multi-replica workload distribution.
-- **Observability:** OpenTelemetry instrumentation and Jaeger distributed tracing.
-- **Frontend:** React and TypeScript client with a dedicated API service layer.
-- **Engineering quality:** CMake, GoogleTest, managed testing, GitHub Actions, static analysis and automated code-quality checks.
-- **Architecture governance:** Documented architectural decisions covering native interoperability, resource limits, service lifetime, authentication, testing boundaries, hosting and deployment readiness.
+- Native execution engine built with modern C++23.
+- Managed-native interoperability through a custom C ABI.
+- .NET 11 integration using dynamic native library loading and P/Invoke.
+- Explicit memory allocation, ownership, and deallocation contracts.
+- ASP.NET Core REST API architecture.
+- Modular native processing and service boundaries.
+- Resource limits and controlled native execution.
+- Docker-based deployment and NGINX reverse-proxy architecture.
+- OpenTelemetry instrumentation and distributed tracing.
+- React and TypeScript frontend.
+- CMake, GoogleTest, managed testing, CI/CD, and static analysis.
 
-**Architecture focus:** Native execution boundaries, managed runtime integration, resource ownership, concurrency, observability, scalability and operational reliability.
+**Architecture focus:** Native execution boundaries, memory ownership, concurrency, managed runtime integration, resource management, observability, and deployment reliability.
 
-### PhotonLab — High-Performance Imaging Workstation
+### 2. PhotonLab — High-Performance Imaging Workstation
 
-[PhotonLab](https://github.com/nitishhsinghhh/PhotonLab)
+**Repository:** [PhotonLab](https://github.com/nitishhsinghhh)
 
-A high-performance workstation for professional 16-bit TIFF image visualization, analysis and processing, combining a WPF desktop application, a managed C# service layer and a native C++17 processing engine.
+A scientific imaging workstation combining a WPF desktop application, managed C# services, and a native C++ image-processing engine.
 
 **Engineering highlights**
 
-- **Native image processing:** C++17 engine supporting gamma correction, median filtering, sharpening and window/level transformations.
-- **Desktop architecture:** WPF and MVVM with separation between UI, ViewModels, application services and core contracts.
-- **Managed–native interoperability:** P/Invoke integration connecting the C# application layer with native C++ processing.
-- **Image analysis:** Histogram generation, statistical analysis and pixel-level inspection.
-- **Responsive processing:** Asynchronous workflows designed to keep the desktop interface responsive.
-- **Cross-platform native builds:** Container-orchestrated build infrastructure targeting Linux shared libraries, Windows DLLs and macOS dynamic libraries.
-- **Engineering quality:** GoogleTest-based native validation, managed unit tests and integration testing.
-- **Observability:** Structured logging and OpenTelemetry integration.
+- Native C++17 image-processing engine.
+- Image transformations including gamma correction, median filtering, sharpening, and window/level adjustment.
+- WPF and MVVM application architecture.
+- Managed-native integration through P/Invoke.
+- Histogram generation and pixel-level analysis.
+- Asynchronous processing workflows.
+- Cross-platform native build infrastructure.
+- GoogleTest-based native validation and managed testing.
+- Structured logging and OpenTelemetry integration.
 
-**Architecture focus:** Separation of concerns, native resource boundaries, image-processing pipelines, cross-platform compilation and testable system design.
+**Architecture focus:** Desktop application architecture, native resource boundaries, image-processing pipelines, asynchronous execution, and cross-platform compilation.
 
-### C++ Engineering Knowledge Base
+### 3. C++ Engineering Knowledge Base
 
-[Tips-and-Tricks-for-Programming-using-Cpp](https://github.com/nitishhsinghhh/Tips-and-Tricks-for-Programming-using-Cpp)
+**Repository:** [Tips-and-Tricks-for-Programming-using-Cpp](https://github.com/nitishhsinghhh/Tips-and-Tricks-for-Programming-using-Cpp)
 
-A practical C++ learning and engineering repository covering:
+A practical engineering knowledge base covering:
 
-- Modern C++ and STL
-- Data Structures and Algorithms
-- Object-Oriented Programming and Design Patterns
-- System Design and Software Architecture
-- Testing and engineering practices
-- Native interoperability and real-world applications
+- Modern C++ and STL.
+- Data structures and algorithms.
+- Object-oriented design and design patterns.
+- Memory management and resource ownership.
+- Concurrency and multithreading.
+- System design and software architecture.
+- Testing and engineering practices.
+- Native interoperability and real-world applications.
+
+### 4. 365 Days of Engineering Excellence
+
+**Repository:** [365-Days-of-Engineering-Excellence](https://github.com/nitishhsinghhh/365-Days-of-Engineering-Excellence)
+
+**365 Days. 365 Engineering Concepts. One Continuous Journey.**
+
+A structured engineering initiative focused on developing deeper knowledge of the foundations and advanced concepts behind modern software systems.
+
+The initiative explores:
+
+- Modern C++ and systems programming.
+- Memory management and concurrency.
+- Operating systems and computer architecture.
+- Distributed systems and networking.
+- Database internals.
+- Software architecture and system design.
+- Performance engineering.
+- Reliability and observability.
+- Build systems and platform engineering.
+- Security and technical leadership.
+
+Every learning day should produce something tangible: an implementation, experiment, benchmark, architecture diagram, engineering decision record, technical explanation, or meaningful contribution.
+
+The objective is not to accumulate commits. It is to strengthen engineering depth, technical judgment, and the ability to design reliable systems.
 
 ---
 
-## 365 Days of Engineering Excellence
+## Professional Engineering Focus
 
-[365-Days-of-Engineering-Excellence](https://github.com/nitishhsinghhh/365-Days-of-Engineering-Excellence)
+**Systems Engineering**
 
-*365 Days. 365 Engineering Concepts. One Continuous Journey.*
+Modern C++, memory models, concurrency, memory management, resource ownership, and native interoperability.
 
-A year-long engineering initiative focused on developing deeper understanding of the foundations and advanced concepts behind modern software systems.
+**Distributed Systems**
 
-The objective is to investigate, implement, benchmark, experiment with and document concepts across:
+Service communication, scalability, workload distribution, failure handling, reliability, and observability.
 
-- Modern C++ and Systems Programming
-- Memory Management and Concurrency
-- Operating Systems and Computer Architecture
-- Distributed Systems and Networking
-- Database Internals
-- System Design and Software Architecture
-- Performance Engineering
-- Reliability and Observability
-- Build Systems and Platform Engineering
-- Security and Technical Leadership
+**Performance Engineering**
 
-Every learning day should produce something tangible: an implementation, experiment, benchmark, architecture diagram, technical explanation, engineering decision record or meaningful open-source contribution.
+Profiling, benchmarking, latency analysis, throughput optimization, and resource utilization.
 
-**The goal isn't to accumulate commits or pull requests. It is to develop engineering depth, strengthen technical judgment and build the ability to design and implement reliable systems.**
+**Platform Engineering**
 
-The repository documents the experiments, implementation details, architectural decisions and lessons learned throughout the journey.
+Build systems, containerization, CI/CD, deployment automation, and cross-platform engineering.
 
----
+**Software Architecture**
 
-## Professional Focus
+System boundaries, architectural trade-offs, maintainability, modernization, and technical decision-making.
 
-- **Systems Engineering:** Modern C++, memory management, concurrency, resource ownership and native interoperability.
-- **Distributed Systems:** Service communication, workload distribution, reliability, failure handling and observability.
-- **Performance Engineering:** Profiling, benchmarking, throughput, latency and resource utilization.
-- **Platform Engineering:** Build systems, containerization, CI/CD, deployment automation and cross-platform engineering.
-- **Software Architecture:** System boundaries, design trade-offs, maintainability and architectural decision-making.
-- **Engineering Leadership:** Technical ownership, mentoring, knowledge sharing and sustainable engineering practices.
+**Technical Leadership**
+
+Engineering ownership, architectural guidance, mentoring, knowledge sharing, technical standards, and sustainable engineering practices.
 
 ---
 
@@ -123,19 +146,19 @@ The repository documents the experiments, implementation details, architectural 
 
 > Software is details. Performance is physics.
 
-Strong engineering comes from understanding systems beyond their interfaces: how they execute, allocate resources, communicate, fail and recover.
+Strong engineering comes from understanding systems beyond their interfaces: how they execute, allocate resources, communicate, scale, and fail.
 
-My focus is on building systems that are not only functional, but also measurable, maintainable, reliable and efficient.
+I value:
 
----
+- Understanding fundamentals before optimizing.
+- Making architectural decisions based on measurable trade-offs.
+- Designing explicit resource and ownership boundaries.
+- Building observable and testable systems.
+- Reducing unnecessary complexity.
+- Improving engineering practices through repeatable processes.
+- Sharing knowledge and raising the technical quality of engineering teams.
 
-## Personal Belief
-
-> The best engineers are not the ones who code the fastest, but those who think the deepest.
-
-Engineering excellence comes from understanding problems at their foundations, questioning assumptions, evaluating trade-offs and making thoughtful technical decisions.
-
-Writing code is only one part of engineering. Understanding why a system behaves the way it does, how it can fail and how it can be made more reliable is what creates lasting engineering value.
+The best engineering solutions are not necessarily the most complicated. They are the ones that solve the right problem with the right trade-offs.
 
 ---
 
@@ -146,8 +169,4 @@ Writing code is only one part of engineering. Understanding why a system behaves
 - [LeetCode](https://leetcode.com/u/nitishhsinghhh/)
 - [GitHub Repositories](https://github.com/nitishhsinghhh?tab=repositories)
 
----
-
 **Building systems. Investigating fundamentals. Improving engineering judgment — one day at a time.**
-
-[![Profile Views](https://komarev.com/ghpvc/?username=nitishhsinghhh&style=flat)](https://github.com/nitishhsinghhh)
